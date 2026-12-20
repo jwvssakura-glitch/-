@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "works": {
+    "6ab9ce78291a06bb1abf82de": {
+      "hashId": "6ab9ce78291a06bb1abf82de",
+      "title": "《火影忍者模拟器》高自由同人",
+      "lastDetailAt": 0,
+      "samples": [
+        {
+          "timestamp": 1797810597813,
+          "source": "safe-list",
+          "viewCount": 9561,
+          "interactionCount": 115370,
+          "likesCount": 64,
+          "bookmarksCount": 67,
+          "commentsCount": 13,
+          "shareCount": 15,
+          "hotScore": 113.75
+        }
+      ]
+    },
+    "6b09c43ca10e1f40a43b1312": {
+      "hashId": "6b09c43ca10e1f40a43b1312",
+      "title": "笼中雀【年上/珐琅/特会玩/门禁/斯文败类】",
+      "lastDetailAt": 1797810597813,
+      "samples": [
+        {
+          "timestamp": 1797810597813,
+          "source": "detail-hourly",
+          "viewCount": 12811,
+          "interactionCount": 58943,
+          "likesCount": 74,
+          "bookmarksCount": 102,
+          "commentsCount": 76,
+          "shareCount": 27,
+          "hotScore": 119.65
+        }
+      ]
+    },
+    "6aa0bc44ac6708845d747d6d": {
+      "hashId": "6aa0bc44ac6708845d747d6d",
+      "title": "《现代人生模拟器》高自由全局美化/abo/星际/现代",
+      "lastDetailAt": 1797810597813,
+      "samples": [
+        {
+          "timestamp": 1797810597813,
+          "source": "detail-hourly",
+          "viewCount": 13440,
+          "interactionCount": 109088,
+          "likesCount": 114,
+          "bookmarksCount": 136,
+          "commentsCount": 35,
+          "shareCount": 18,
+          "hotScore": 112.25
+        }
+      ]
+    },
+    "6b17f30a7937610fcea9bb16": {
+      "hashId": "6b17f30a7937610fcea9bb16",
+      "title": "鬼灭之刃模拟器 |高自由/高还原/高张力",
+      "lastDetailAt": 1797810597813,
+      "samples": [
+        {
+          "timestamp": 1797810597813,
+          "source": "detail-hourly",
+          "viewCount": 1991,
+          "interactionCount": 11996,
+          "likesCount": 50,
+          "bookmarksCount": 39,
+          "commentsCount": 31,
+          "shareCount": 18,
+          "hotScore": 104.01
+        }
+      ]
+    }
+  },
+  "updatedAt": "2026-12-21T07:49:57.813553+08:00"
+}
