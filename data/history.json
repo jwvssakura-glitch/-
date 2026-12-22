@@ -390,13 +390,24 @@
           "commentsCount": 13,
           "shareCount": 15,
           "hotScore": 113.7
+        },
+        {
+          "timestamp": 1797936289232,
+          "source": "safe-list",
+          "viewCount": 9668,
+          "interactionCount": 117700,
+          "likesCount": 64,
+          "bookmarksCount": 67,
+          "commentsCount": 13,
+          "shareCount": 15,
+          "hotScore": 113.7
         }
       ]
     },
     "6b09c43ca10e1f40a43b1312": {
       "hashId": "6b09c43ca10e1f40a43b1312",
       "title": "笼中雀【年上/珐琅/特会玩/门禁/斯文败类】",
-      "lastDetailAt": 1797932857405,
+      "lastDetailAt": 1797936289232,
       "samples": [
         {
           "timestamp": 1797810597813,
@@ -683,13 +694,24 @@
           "commentsCount": 78,
           "shareCount": 27,
           "hotScore": 119.81
+        },
+        {
+          "timestamp": 1797936289232,
+          "source": "detail-hourly",
+          "viewCount": 13047,
+          "interactionCount": 61255,
+          "likesCount": 74,
+          "bookmarksCount": 102,
+          "commentsCount": 79,
+          "shareCount": 27,
+          "hotScore": 119.83
         }
       ]
     },
     "6aa0bc44ac6708845d747d6d": {
       "hashId": "6aa0bc44ac6708845d747d6d",
       "title": "《现代人生模拟器》高自由全局美化/abo/星际/现代",
-      "lastDetailAt": 1797932857405,
+      "lastDetailAt": 1797936289232,
       "samples": [
         {
           "timestamp": 1797810597813,
@@ -976,13 +998,24 @@
           "commentsCount": 35,
           "shareCount": 18,
           "hotScore": 112.19
+        },
+        {
+          "timestamp": 1797936289232,
+          "source": "detail-hourly",
+          "viewCount": 13649,
+          "interactionCount": 111026,
+          "likesCount": 114,
+          "bookmarksCount": 136,
+          "commentsCount": 35,
+          "shareCount": 18,
+          "hotScore": 112.18
         }
       ]
     },
     "6b17f30a7937610fcea9bb16": {
       "hashId": "6b17f30a7937610fcea9bb16",
       "title": "鬼灭之刃模拟器 |高自由/高还原/高张力",
-      "lastDetailAt": 1797932857405,
+      "lastDetailAt": 1797936289232,
       "samples": [
         {
           "timestamp": 1797810597813,
@@ -1269,9 +1302,20 @@
           "commentsCount": 31,
           "shareCount": 19,
           "hotScore": 105.86
+        },
+        {
+          "timestamp": 1797936289232,
+          "source": "detail-hourly",
+          "viewCount": 2263,
+          "interactionCount": 14407,
+          "likesCount": 57,
+          "bookmarksCount": 45,
+          "commentsCount": 31,
+          "shareCount": 19,
+          "hotScore": 105.88
         }
       ]
     }
   },
-  "updatedAt": "2026-12-22T17:47:37.405960+08:00"
+  "updatedAt": "2026-12-22T18:44:49.232705+08:00"
 }
