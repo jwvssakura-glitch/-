@@ -522,6 +522,17 @@
           "commentsCount": 13,
           "shareCount": 15,
           "hotScore": 113.68
+        },
+        {
+          "timestamp": 1797976550171,
+          "source": "safe-list",
+          "viewCount": 9706,
+          "interactionCount": 118433,
+          "likesCount": 64,
+          "bookmarksCount": 67,
+          "commentsCount": 13,
+          "shareCount": 15,
+          "hotScore": 113.68
         }
       ]
     },
@@ -1735,5 +1746,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-23T05:12:59.035362+08:00"
+  "updatedAt": "2026-12-23T05:55:50.171725+08:00"
 }
