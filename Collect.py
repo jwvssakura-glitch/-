@@ -3,8 +3,9 @@
 Storvia 定时采集脚本（配合 GitHub Actions 使用，免费 24 小时运行）
 规则：
 - 优先从公开热门列表 get-prompts/hot 读取（不增加浏览量）
-- 若作品不在热门列表中，仅在距离上次详情采集 >= 55 分钟、或新加坡时间 00:00 零点窗口时，
-  才调用一次 get-prompt-detail/v4?hash_id=...（避免频繁增加浏览量）
+- 若作品不在热门列表中：
+  1) 每天新加坡时间 00:00–00:30（零点窗口）强制采集 1 次（每天零点最多 1 次）
+  2) 平时距离上次详情采集 >= 55 分钟时采集 1 次（约每小时 1 次）
 - 结果追加保存至 data/history.json
 """
 
@@ -22,12 +23,16 @@ from datetime import datetime, timezone, timedelta
 # 新加坡时间 (UTC+8)
 SG_TZ = timezone(timedelta(hours=8))
 
-# 需要监测的作品 ID 列表（可按需增删）
+# 需要 24 小时自动监测的作品 ID 列表（共 8 部）
 WORKS = [
-    "6ab9ce78291a06bb1abf82de",  # 火影忍者模拟器
-    "6b09c43ca10e1f40a43b1312",
-    "6aa0bc44ac6708845d747d6d",
-    "6b17f30a7937610fcea9bb16",
+    "6ab9ce78291a06bb1abf82de",  # 《火影忍者模拟器》高自由同人
+    "6aa0bc44ac6708845d747d6d",  # 《现代人生模拟器》高自由全局美化/abo/星际/现代
+    "6aa823c60fc7d7d2f283014c",  # 《古代人生模拟器》高自由全局美化
+    "6aa8ad872afb816ab2595baf",  # Faker·李相赫｜反差萌·天才·电竞选手
+    "6a94fb9dc0de903729e58e81",  # 《萌学园模拟器》(高自由魔法同人学园)
+    "6b09c43ca10e1f40a43b1312",  # 笼中雀【年上/珐琅/特会玩/门禁/斯文败类】
+    "6b1dfb8ae5a8d394fa6d82f5",  # Ying Chongjing / 应崇景【冷脸萌，闷骚】
+    "6a78fd956bb4ff9ddd5dbce8",  # 新增作品
 ]
 
 HOT_URL = "https://api.storvia.ai/functions/v1/get-prompts/hot"
@@ -110,8 +115,9 @@ def save_history(history: dict) -> None:
 
 def main() -> int:
     now_dt = datetime.now(SG_TZ)
+    today_key = now_dt.strftime("%Y-%m-%d")
     now_ms = int(time.time() * 1000)
-    is_midnight_window = now_dt.hour == 0 and now_dt.minute < 15
+    is_midnight_window = now_dt.hour == 0 and now_dt.minute < 30
 
     history = load_history()
     works_store = history.setdefault("works", {})
@@ -132,7 +138,13 @@ def main() -> int:
             continue
         entry = works_store.setdefault(
             wid,
-            {"hashId": wid, "title": "", "lastDetailAt": 0, "samples": []},
+            {
+                "hashId": wid,
+                "title": "",
+                "lastDetailAt": 0,
+                "lastMidnightDate": "",
+                "samples": [],
+            },
         )
         samples: list[dict] = entry.setdefault("samples", [])
 
@@ -149,26 +161,33 @@ def main() -> int:
                 print(f"[safe-list] {wid} ok interaction={sample['interactionCount']}")
             continue
 
-        # B. 不在热门榜内：仅在零点窗口或距离上次详情 >= 55 分钟时读 1 次详情
+        # B. 不在热门榜内：零点窗口每天强制 1 次，其余时间约每小时 1 次
         last_detail_ms = int(entry.get("lastDetailAt") or 0)
         elapsed_sec = (now_ms - last_detail_ms) / 1000
-        if not is_midnight_window and elapsed_sec < HOURLY_MIN_SECONDS:
+        need_midnight = is_midnight_window and entry.get("lastMidnightDate") != today_key
+        if not need_midnight and elapsed_sec < HOURLY_MIN_SECONDS:
             remain_min = max(1, int((HOURLY_MIN_SECONDS - elapsed_sec) // 60))
             print(f"[skip] {wid} unlisted, next detail in ~{remain_min} min")
             continue
 
         try:
             detail_payload = fetch_json(DETAIL_URL + urllib.parse.quote(wid))
-            if isinstance(detail_payload, dict) and detail_payload.get("success") and isinstance(detail_payload.get("data"), dict):
+            if (
+                isinstance(detail_payload, dict)
+                and detail_payload.get("success")
+                and isinstance(detail_payload.get("data"), dict)
+            ):
                 data = detail_payload["data"]
                 if data.get("title"):
                     entry["title"] = data["title"]
-                src = "detail-midnight" if is_midnight_window else "detail-hourly"
+                src = "detail-midnight" if need_midnight else "detail-hourly"
                 sample = to_sample(data, now_ms, src)
                 if "interactionCount" in sample:
                     samples.append(sample)
                     entry["samples"] = samples[-MAX_SAMPLES_PER_WORK:]
                     entry["lastDetailAt"] = now_ms
+                    if need_midnight:
+                        entry["lastMidnightDate"] = today_key
                     updated += 1
                     print(f"[{src}] {wid} ok interaction={sample['interactionCount']}")
             else:
