@@ -643,13 +643,24 @@
           "commentsCount": 13,
           "shareCount": 15,
           "hotScore": 113.68
+        },
+        {
+          "timestamp": 1798015149902,
+          "source": "safe-list",
+          "viewCount": 9729,
+          "interactionCount": 119359,
+          "likesCount": 64,
+          "bookmarksCount": 67,
+          "commentsCount": 13,
+          "shareCount": 15,
+          "hotScore": 113.68
         }
       ]
     },
     "6b09c43ca10e1f40a43b1312": {
       "hashId": "6b09c43ca10e1f40a43b1312",
       "title": "笼中雀【年上/珐琅/特会玩/门禁/斯文败类】",
-      "lastDetailAt": 1798011765037,
+      "lastDetailAt": 1798015149902,
       "samples": [
         {
           "timestamp": 1797810597813,
@@ -1145,13 +1156,24 @@
           "commentsCount": 84,
           "shareCount": 28,
           "hotScore": 119.94
+        },
+        {
+          "timestamp": 1798015149902,
+          "source": "detail-hourly",
+          "viewCount": 13178,
+          "interactionCount": 62469,
+          "likesCount": 75,
+          "bookmarksCount": 102,
+          "commentsCount": 84,
+          "shareCount": 28,
+          "hotScore": 119.94
         }
       ]
     },
     "6aa0bc44ac6708845d747d6d": {
       "hashId": "6aa0bc44ac6708845d747d6d",
       "title": "《现代人生模拟器》高自由全局美化/abo/星际/现代",
-      "lastDetailAt": 1798011765037,
+      "lastDetailAt": 1798015149902,
       "samples": [
         {
           "timestamp": 1797810597813,
@@ -1647,13 +1669,24 @@
           "commentsCount": 35,
           "shareCount": 18,
           "hotScore": 112.15
+        },
+        {
+          "timestamp": 1798015149902,
+          "source": "detail-hourly",
+          "viewCount": 13771,
+          "interactionCount": 112287,
+          "likesCount": 114,
+          "bookmarksCount": 136,
+          "commentsCount": 35,
+          "shareCount": 18,
+          "hotScore": 112.14
         }
       ]
     },
     "6b17f30a7937610fcea9bb16": {
       "hashId": "6b17f30a7937610fcea9bb16",
       "title": "鬼灭之刃模拟器 |高自由/高还原/高张力",
-      "lastDetailAt": 1798011765037,
+      "lastDetailAt": 1798015149902,
       "samples": [
         {
           "timestamp": 1797810597813,
@@ -2149,9 +2182,20 @@
           "commentsCount": 33,
           "shareCount": 19,
           "hotScore": 106.63
+        },
+        {
+          "timestamp": 1798015149902,
+          "source": "detail-hourly",
+          "viewCount": 2390,
+          "interactionCount": 15590,
+          "likesCount": 58,
+          "bookmarksCount": 47,
+          "commentsCount": 33,
+          "shareCount": 19,
+          "hotScore": 106.64
         }
       ]
     }
   },
-  "updatedAt": "2026-12-23T15:42:45.037020+08:00"
+  "updatedAt": "2026-12-23T16:39:09.902915+08:00"
 }
