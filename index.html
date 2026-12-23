@@ -1957,19 +1957,25 @@ function observedHour(points,begin,duration,now){
  const end=begin+duration
  const inside=points.filter(p=>p.timestamp>=begin&&p.timestamp<end)
  const a=inside[0],last=inside.at(-1)
- const next=last&&end-last.timestamp<=EDGE?points.find(p=>p.timestamp>=end&&p.timestamp<=end+EDGE):null
+ let next=last&&end-last.timestamp<=EDGE?points.find(p=>p.timestamp>=end&&p.timestamp<=end+EDGE):null
+ let crossHour=false
+ if(!next&&duration>=HR&&a&&a===last){
+  const after=points.find(p=>p.timestamp>=end&&p.timestamp<=end+2*HR)
+  if(after){next=after;crossHour=true}
+ }
  const z=next||last
  const value=a&&z.timestamp>a.timestamp?z.interactionCount-a.interactionCount:null
- const full=value!=null&&a.timestamp-begin<=EDGE&&z.timestamp>=end-EDGE&&end<=now
- const state=begin>now?'未到时段':value==null?(a?'仅一次读数':'缺少记录'):value<0?'累计回落':full?'完整时段':end>now&&now-z.timestamp<=EDGE?'记录中':'部分时段'
+ const full=!crossHour&&value!=null&&a.timestamp-begin<=EDGE&&z.timestamp>=end-EDGE&&end<=now
+ const state=begin>now?'未到时段':value==null?(a?'仅一次读数':'缺少记录'):value<0?'累计回落':full?'完整时段':crossHour?'跨时段实测':end>now&&now-z.timestamp<=EDGE?'记录中':'部分时段'
  return {value,full:full&&value>=0,state,range:a?formatTime(a.timestamp,false)+(a!==z?' – '+formatTime(z.timestamp,false):''):''}
 }
 function hourDay(rt,d,extra,now){
- const start=dayStart(d),limit=start+24*HR+EDGE
- const valid=p=>p.timestamp>=start&&p.timestamp<=limit&&Number.isSafeInteger(p.interactionCount)
- const local=rt.work.samples.filter(valid)
+ const start=dayStart(d),dayEnd=start+24*HR+EDGE,lookahead=start+24*HR+2*HR
+ const valid=p=>p.timestamp>=start&&p.timestamp<=lookahead&&Number.isSafeInteger(p.interactionCount)
+ const inDay=p=>p.timestamp>=start&&p.timestamp<=dayEnd&&Number.isSafeInteger(p.interactionCount)
+ const local=rt.work.samples.filter(inDay)
  const readings=new Map()
- for(const list of [rt.hourSnapshots||[],extra,local])for(const p of list)if(valid(p))readings.set(p.timestamp,p)
+ for(const list of [rt.hourSnapshots||[],extra,rt.work.samples])for(const p of list)if(valid(p))readings.set(p.timestamp,p)
  const points=[...readings.values()].sort((a,b)=>a.timestamp-b.timestamp)
  return Array.from({length:24},(_,i)=>({...observedHour(points,start+i*HR,HR,now),i,local}))
 }
