@@ -1006,6 +1006,17 @@
           "commentsCount": 13,
           "shareCount": 16,
           "hotScore": 113.68
+        },
+        {
+          "timestamp": 1798122627268,
+          "source": "safe-list",
+          "viewCount": 9790,
+          "interactionCount": 121204,
+          "likesCount": 66,
+          "bookmarksCount": 69,
+          "commentsCount": 13,
+          "shareCount": 16,
+          "hotScore": 113.67
         }
       ]
     },
@@ -3369,6 +3380,17 @@
           "commentsCount": 36,
           "shareCount": 3,
           "hotScore": 110.97
+        },
+        {
+          "timestamp": 1798122627268,
+          "source": "safe-list",
+          "viewCount": 11844,
+          "interactionCount": 91146,
+          "likesCount": 103,
+          "bookmarksCount": 136,
+          "commentsCount": 36,
+          "shareCount": 3,
+          "hotScore": 110.97
         }
       ]
     },
@@ -3669,6 +3691,17 @@
           "source": "safe-list",
           "viewCount": 15370,
           "interactionCount": 354614,
+          "likesCount": 150,
+          "bookmarksCount": 134,
+          "commentsCount": 9,
+          "shareCount": 25,
+          "hotScore": 122.01
+        },
+        {
+          "timestamp": 1798122627268,
+          "source": "safe-list",
+          "viewCount": 15377,
+          "interactionCount": 354827,
           "likesCount": 150,
           "bookmarksCount": 134,
           "commentsCount": 9,
@@ -3979,6 +4012,17 @@
           "commentsCount": 21,
           "shareCount": 58,
           "hotScore": 115.23
+        },
+        {
+          "timestamp": 1798122627268,
+          "source": "safe-list",
+          "viewCount": 19296,
+          "interactionCount": 180382,
+          "likesCount": 214,
+          "bookmarksCount": 236,
+          "commentsCount": 21,
+          "shareCount": 58,
+          "hotScore": 115.22
         }
       ]
     },
@@ -4417,5 +4461,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-24T21:38:00.201047+08:00"
+  "updatedAt": "2026-12-24T22:30:27.268164+08:00"
 }
