@@ -1105,6 +1105,17 @@
           "commentsCount": 13,
           "shareCount": 16,
           "hotScore": 113.66
+        },
+        {
+          "timestamp": 1798150067864,
+          "source": "safe-list",
+          "viewCount": 9809,
+          "interactionCount": 121548,
+          "likesCount": 66,
+          "bookmarksCount": 69,
+          "commentsCount": 13,
+          "shareCount": 16,
+          "hotScore": 113.65
         }
       ]
     },
@@ -3677,6 +3688,17 @@
           "commentsCount": 38,
           "shareCount": 3,
           "hotScore": 111.01
+        },
+        {
+          "timestamp": 1798150067864,
+          "source": "safe-list",
+          "viewCount": 11871,
+          "interactionCount": 91385,
+          "likesCount": 104,
+          "bookmarksCount": 136,
+          "commentsCount": 38,
+          "shareCount": 3,
+          "hotScore": 111
         }
       ]
     },
@@ -4081,6 +4103,17 @@
           "commentsCount": 9,
           "shareCount": 25,
           "hotScore": 122
+        },
+        {
+          "timestamp": 1798150067864,
+          "source": "safe-list",
+          "viewCount": 15403,
+          "interactionCount": 356180,
+          "likesCount": 150,
+          "bookmarksCount": 134,
+          "commentsCount": 9,
+          "shareCount": 25,
+          "hotScore": 121.99
         }
       ]
     },
@@ -4480,6 +4513,17 @@
           "source": "safe-list",
           "viewCount": 19314,
           "interactionCount": 180713,
+          "likesCount": 214,
+          "bookmarksCount": 236,
+          "commentsCount": 21,
+          "shareCount": 58,
+          "hotScore": 115.19
+        },
+        {
+          "timestamp": 1798150067864,
+          "source": "safe-list",
+          "viewCount": 19314,
+          "interactionCount": 180727,
           "likesCount": 214,
           "bookmarksCount": 236,
           "commentsCount": 21,
@@ -5033,5 +5077,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-25T05:19:13.486497+08:00"
+  "updatedAt": "2026-12-25T06:07:47.864697+08:00"
 }
