@@ -1215,13 +1215,24 @@
           "commentsCount": 13,
           "shareCount": 16,
           "hotScore": 113.59
+        },
+        {
+          "timestamp": 1798185189610,
+          "source": "safe-list",
+          "viewCount": 9820,
+          "interactionCount": 121799,
+          "likesCount": 65,
+          "bookmarksCount": 69,
+          "commentsCount": 13,
+          "shareCount": 16,
+          "hotScore": 113.59
         }
       ]
     },
     "6b09c43ca10e1f40a43b1312": {
       "hashId": "6b09c43ca10e1f40a43b1312",
       "title": "笼中雀【年上/珐琅/特会玩/门禁/斯文败类】",
-      "lastDetailAt": 1798180665524,
+      "lastDetailAt": 1798185189610,
       "samples": [
         {
           "timestamp": 1797810597813,
@@ -2102,6 +2113,17 @@
           "commentsCount": 96,
           "shareCount": 28,
           "hotScore": 120.35
+        },
+        {
+          "timestamp": 1798185189610,
+          "source": "detail-hourly",
+          "viewCount": 13563,
+          "interactionCount": 65722,
+          "likesCount": 81,
+          "bookmarksCount": 107,
+          "commentsCount": 96,
+          "shareCount": 28,
+          "hotScore": 120.35
         }
       ],
       "lastMidnightDate": "2026-12-25"
@@ -2109,7 +2131,7 @@
     "6aa0bc44ac6708845d747d6d": {
       "hashId": "6aa0bc44ac6708845d747d6d",
       "title": "《现代人生模拟器》高自由全局美化/abo/星际/现代",
-      "lastDetailAt": 1798180665524,
+      "lastDetailAt": 1798185189610,
       "samples": [
         {
           "timestamp": 1797810597813,
@@ -2990,6 +3012,17 @@
           "commentsCount": 36,
           "shareCount": 18,
           "hotScore": 112.08
+        },
+        {
+          "timestamp": 1798185189610,
+          "source": "detail-hourly",
+          "viewCount": 14005,
+          "interactionCount": 114577,
+          "likesCount": 117,
+          "bookmarksCount": 142,
+          "commentsCount": 36,
+          "shareCount": 18,
+          "hotScore": 112.1
         }
       ],
       "lastMidnightDate": "2026-12-25"
@@ -4051,6 +4084,17 @@
           "commentsCount": 38,
           "shareCount": 3,
           "hotScore": 110.96
+        },
+        {
+          "timestamp": 1798185189610,
+          "source": "safe-list",
+          "viewCount": 11879,
+          "interactionCount": 91525,
+          "likesCount": 104,
+          "bookmarksCount": 136,
+          "commentsCount": 38,
+          "shareCount": 3,
+          "hotScore": 110.95
         }
       ]
     },
@@ -4565,6 +4609,17 @@
           "commentsCount": 9,
           "shareCount": 25,
           "hotScore": 121.95
+        },
+        {
+          "timestamp": 1798185189610,
+          "source": "safe-list",
+          "viewCount": 15440,
+          "interactionCount": 356852,
+          "likesCount": 150,
+          "bookmarksCount": 134,
+          "commentsCount": 9,
+          "shareCount": 25,
+          "hotScore": 121.94
         }
       ]
     },
@@ -5079,13 +5134,24 @@
           "commentsCount": 21,
           "shareCount": 58,
           "hotScore": 115.16
+        },
+        {
+          "timestamp": 1798185189610,
+          "source": "safe-list",
+          "viewCount": 19325,
+          "interactionCount": 181254,
+          "likesCount": 214,
+          "bookmarksCount": 236,
+          "commentsCount": 21,
+          "shareCount": 58,
+          "hotScore": 115.15
         }
       ]
     },
     "6b1dfb8ae5a8d394fa6d82f5": {
       "hashId": "6b1dfb8ae5a8d394fa6d82f5",
       "title": "应崇景【冷脸萌，闷骚】",
-      "lastDetailAt": 1798180665524,
+      "lastDetailAt": 1798185189610,
       "lastMidnightDate": "2026-12-25",
       "samples": [
         {
@@ -5428,13 +5494,24 @@
           "commentsCount": 30,
           "shareCount": 6,
           "hotScore": 100.59
+        },
+        {
+          "timestamp": 1798185189610,
+          "source": "detail-hourly",
+          "viewCount": 2505,
+          "interactionCount": 9558,
+          "likesCount": 33,
+          "bookmarksCount": 36,
+          "commentsCount": 30,
+          "shareCount": 6,
+          "hotScore": 100.65
         }
       ]
     },
     "6a78fd956bb4ff9ddd5dbce8": {
       "hashId": "6a78fd956bb4ff9ddd5dbce8",
       "title": "贺祈【坏，慎入】",
-      "lastDetailAt": 1798180665524,
+      "lastDetailAt": 1798185189610,
       "lastMidnightDate": "2026-12-25",
       "samples": [
         {
@@ -5777,9 +5854,20 @@
           "commentsCount": 141,
           "shareCount": 24,
           "hotScore": 114.8
+        },
+        {
+          "timestamp": 1798185189610,
+          "source": "detail-hourly",
+          "viewCount": 17297,
+          "interactionCount": 231474,
+          "likesCount": 151,
+          "bookmarksCount": 152,
+          "commentsCount": 141,
+          "shareCount": 24,
+          "hotScore": 114.8
         }
       ]
     }
   },
-  "updatedAt": "2026-12-25T14:37:45.524804+08:00"
+  "updatedAt": "2026-12-25T15:53:09.610326+08:00"
 }
