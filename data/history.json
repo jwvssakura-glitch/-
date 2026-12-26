@@ -1567,6 +1567,17 @@
           "commentsCount": 13,
           "shareCount": 16,
           "hotScore": 113.56
+        },
+        {
+          "timestamp": 1798279518940,
+          "source": "safe-list",
+          "viewCount": 9877,
+          "interactionCount": 123195,
+          "likesCount": 67,
+          "bookmarksCount": 70,
+          "commentsCount": 13,
+          "shareCount": 16,
+          "hotScore": 113.56
         }
       ]
     },
@@ -5173,6 +5184,17 @@
           "commentsCount": 38,
           "shareCount": 3,
           "hotScore": 110.9
+        },
+        {
+          "timestamp": 1798279518940,
+          "source": "safe-list",
+          "viewCount": 11971,
+          "interactionCount": 92717,
+          "likesCount": 104,
+          "bookmarksCount": 136,
+          "commentsCount": 38,
+          "shareCount": 3,
+          "hotScore": 110.9
         }
       ]
     },
@@ -6039,6 +6061,17 @@
           "commentsCount": 9,
           "shareCount": 26,
           "hotScore": 121.85
+        },
+        {
+          "timestamp": 1798279518940,
+          "source": "safe-list",
+          "viewCount": 15586,
+          "interactionCount": 359744,
+          "likesCount": 151,
+          "bookmarksCount": 135,
+          "commentsCount": 9,
+          "shareCount": 26,
+          "hotScore": 121.84
         }
       ]
     },
@@ -6900,6 +6933,17 @@
           "source": "safe-list",
           "viewCount": 19395,
           "interactionCount": 182301,
+          "likesCount": 214,
+          "bookmarksCount": 236,
+          "commentsCount": 21,
+          "shareCount": 58,
+          "hotScore": 115.03
+        },
+        {
+          "timestamp": 1798279518940,
+          "source": "safe-list",
+          "viewCount": 19396,
+          "interactionCount": 182353,
           "likesCount": 214,
           "bookmarksCount": 236,
           "commentsCount": 21,
@@ -8025,5 +8069,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-26T17:19:21.215401+08:00"
+  "updatedAt": "2026-12-26T18:05:18.940221+08:00"
 }
