@@ -1886,6 +1886,17 @@
           "commentsCount": 13,
           "shareCount": 16,
           "hotScore": 113.48
+        },
+        {
+          "timestamp": 1798359361904,
+          "source": "safe-list",
+          "viewCount": 9913,
+          "interactionCount": 124017,
+          "likesCount": 67,
+          "bookmarksCount": 70,
+          "commentsCount": 13,
+          "shareCount": 16,
+          "hotScore": 113.48
         }
       ]
     },
@@ -6185,6 +6196,17 @@
           "commentsCount": 38,
           "shareCount": 3,
           "hotScore": 110.84
+        },
+        {
+          "timestamp": 1798359361904,
+          "source": "safe-list",
+          "viewCount": 12039,
+          "interactionCount": 93512,
+          "likesCount": 104,
+          "bookmarksCount": 137,
+          "commentsCount": 38,
+          "shareCount": 3,
+          "hotScore": 110.84
         }
       ]
     },
@@ -7365,6 +7387,17 @@
           "source": "safe-list",
           "viewCount": 15658,
           "interactionCount": 362174,
+          "likesCount": 151,
+          "bookmarksCount": 136,
+          "commentsCount": 9,
+          "shareCount": 27,
+          "hotScore": 121.76
+        },
+        {
+          "timestamp": 1798359361904,
+          "source": "safe-list",
+          "viewCount": 15665,
+          "interactionCount": 362357,
           "likesCount": 151,
           "bookmarksCount": 136,
           "commentsCount": 9,
@@ -8555,6 +8588,17 @@
           "commentsCount": 21,
           "shareCount": 58,
           "hotScore": 114.95
+        },
+        {
+          "timestamp": 1798359361904,
+          "source": "safe-list",
+          "viewCount": 19457,
+          "interactionCount": 183605,
+          "likesCount": 215,
+          "bookmarksCount": 235,
+          "commentsCount": 21,
+          "shareCount": 58,
+          "hotScore": 114.94
         }
       ]
     },
@@ -10049,5 +10093,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-27T15:24:20.140413+08:00"
+  "updatedAt": "2026-12-27T16:16:01.904398+08:00"
 }
