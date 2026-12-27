@@ -2051,6 +2051,17 @@
           "commentsCount": 13,
           "shareCount": 16,
           "hotScore": 113.44
+        },
+        {
+          "timestamp": 1798400292137,
+          "source": "safe-list",
+          "viewCount": 9939,
+          "interactionCount": 124478,
+          "likesCount": 67,
+          "bookmarksCount": 70,
+          "commentsCount": 13,
+          "shareCount": 16,
+          "hotScore": 113.44
         }
       ]
     },
@@ -6691,6 +6702,17 @@
           "commentsCount": 38,
           "shareCount": 3,
           "hotScore": 110.81
+        },
+        {
+          "timestamp": 1798400292137,
+          "source": "safe-list",
+          "viewCount": 12064,
+          "interactionCount": 93942,
+          "likesCount": 104,
+          "bookmarksCount": 137,
+          "commentsCount": 38,
+          "shareCount": 3,
+          "hotScore": 110.81
         }
       ]
     },
@@ -8036,6 +8058,17 @@
           "source": "safe-list",
           "viewCount": 15714,
           "interactionCount": 364381,
+          "likesCount": 151,
+          "bookmarksCount": 136,
+          "commentsCount": 9,
+          "shareCount": 27,
+          "hotScore": 121.73
+        },
+        {
+          "timestamp": 1798400292137,
+          "source": "safe-list",
+          "viewCount": 15718,
+          "interactionCount": 364427,
           "likesCount": 151,
           "bookmarksCount": 136,
           "commentsCount": 9,
@@ -9391,6 +9424,17 @@
           "commentsCount": 21,
           "shareCount": 58,
           "hotScore": 114.9
+        },
+        {
+          "timestamp": 1798400292137,
+          "source": "safe-list",
+          "viewCount": 19486,
+          "interactionCount": 184030,
+          "likesCount": 216,
+          "bookmarksCount": 235,
+          "commentsCount": 21,
+          "shareCount": 58,
+          "hotScore": 114.89
         }
       ]
     },
@@ -11061,5 +11105,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-28T02:57:50.971191+08:00"
+  "updatedAt": "2026-12-28T03:38:12.137493+08:00"
 }
