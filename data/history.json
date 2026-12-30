@@ -2667,6 +2667,17 @@
           "commentsCount": 13,
           "shareCount": 16,
           "hotScore": 113.27
+        },
+        {
+          "timestamp": 1798599007272,
+          "source": "safe-list",
+          "viewCount": 10048,
+          "interactionCount": 126607,
+          "likesCount": 69,
+          "bookmarksCount": 71,
+          "commentsCount": 13,
+          "shareCount": 16,
+          "hotScore": 113.27
         }
       ]
     },
@@ -8825,6 +8836,17 @@
           "commentsCount": 38,
           "shareCount": 3,
           "hotScore": 110.6
+        },
+        {
+          "timestamp": 1798599007272,
+          "source": "safe-list",
+          "viewCount": 12292,
+          "interactionCount": 95198,
+          "likesCount": 104,
+          "bookmarksCount": 140,
+          "commentsCount": 38,
+          "shareCount": 3,
+          "hotScore": 110.59
         }
       ]
     },
@@ -10791,6 +10813,17 @@
           "commentsCount": 9,
           "shareCount": 28,
           "hotScore": 121.47
+        },
+        {
+          "timestamp": 1798599007272,
+          "source": "safe-list",
+          "viewCount": 15880,
+          "interactionCount": 369359,
+          "likesCount": 151,
+          "bookmarksCount": 136,
+          "commentsCount": 9,
+          "shareCount": 28,
+          "hotScore": 121.46
         }
       ]
     },
@@ -12757,6 +12790,17 @@
           "commentsCount": 21,
           "shareCount": 58,
           "hotScore": 114.66
+        },
+        {
+          "timestamp": 1798599007272,
+          "source": "safe-list",
+          "viewCount": 19611,
+          "interactionCount": 186673,
+          "likesCount": 216,
+          "bookmarksCount": 235,
+          "commentsCount": 21,
+          "shareCount": 58,
+          "hotScore": 114.65
         }
       ]
     },
@@ -15329,5 +15373,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-30T09:56:22.533978+08:00"
+  "updatedAt": "2026-12-30T10:50:07.272687+08:00"
 }
