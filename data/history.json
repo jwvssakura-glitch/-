@@ -3723,6 +3723,17 @@
           "commentsCount": 14,
           "shareCount": 16,
           "hotScore": 113.05
+        },
+        {
+          "timestamp": 1798910118433,
+          "source": "safe-list",
+          "viewCount": 10248,
+          "interactionCount": 130138,
+          "likesCount": 71,
+          "bookmarksCount": 72,
+          "commentsCount": 14,
+          "shareCount": 16,
+          "hotScore": 113.05
         }
       ]
     },
@@ -12367,6 +12378,17 @@
           "commentsCount": 38,
           "shareCount": 3,
           "hotScore": 110.36
+        },
+        {
+          "timestamp": 1798910118433,
+          "source": "safe-list",
+          "viewCount": 12556,
+          "interactionCount": 98062,
+          "likesCount": 106,
+          "bookmarksCount": 146,
+          "commentsCount": 38,
+          "shareCount": 3,
+          "hotScore": 110.36
         }
       ]
     },
@@ -15389,6 +15411,17 @@
           "commentsCount": 9,
           "shareCount": 28,
           "hotScore": 121.05
+        },
+        {
+          "timestamp": 1798910118433,
+          "source": "safe-list",
+          "viewCount": 16130,
+          "interactionCount": 377359,
+          "likesCount": 151,
+          "bookmarksCount": 136,
+          "commentsCount": 9,
+          "shareCount": 28,
+          "hotScore": 121.05
         }
       ]
     },
@@ -18406,6 +18439,17 @@
           "source": "safe-list",
           "viewCount": 19732,
           "interactionCount": 189647,
+          "likesCount": 217,
+          "bookmarksCount": 235,
+          "commentsCount": 21,
+          "shareCount": 58,
+          "hotScore": 114.23
+        },
+        {
+          "timestamp": 1798910118433,
+          "source": "safe-list",
+          "viewCount": 19737,
+          "interactionCount": 189692,
           "likesCount": 217,
           "bookmarksCount": 235,
           "commentsCount": 21,
@@ -22413,5 +22457,5 @@
       ]
     }
   },
-  "updatedAt": "2027-01-03T00:32:34.914182+08:00"
+  "updatedAt": "2027-01-03T01:15:18.433081+08:00"
 }
