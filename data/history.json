@@ -3679,6 +3679,17 @@
           "commentsCount": 14,
           "shareCount": 16,
           "hotScore": 113.06
+        },
+        {
+          "timestamp": 1798899640520,
+          "source": "safe-list",
+          "viewCount": 10235,
+          "interactionCount": 130034,
+          "likesCount": 71,
+          "bookmarksCount": 72,
+          "commentsCount": 14,
+          "shareCount": 16,
+          "hotScore": 113.06
         }
       ]
     },
@@ -12235,6 +12246,17 @@
           "commentsCount": 38,
           "shareCount": 3,
           "hotScore": 110.36
+        },
+        {
+          "timestamp": 1798899640520,
+          "source": "safe-list",
+          "viewCount": 12533,
+          "interactionCount": 97964,
+          "likesCount": 106,
+          "bookmarksCount": 146,
+          "commentsCount": 38,
+          "shareCount": 3,
+          "hotScore": 110.37
         }
       ]
     },
@@ -15208,6 +15230,17 @@
           "source": "safe-list",
           "viewCount": 16109,
           "interactionCount": 376729,
+          "likesCount": 151,
+          "bookmarksCount": 136,
+          "commentsCount": 9,
+          "shareCount": 28,
+          "hotScore": 121.06
+        },
+        {
+          "timestamp": 1798899640520,
+          "source": "safe-list",
+          "viewCount": 16114,
+          "interactionCount": 376847,
           "likesCount": 151,
           "bookmarksCount": 136,
           "commentsCount": 9,
@@ -18187,6 +18220,17 @@
           "viewCount": 19728,
           "interactionCount": 189491,
           "likesCount": 216,
+          "bookmarksCount": 235,
+          "commentsCount": 21,
+          "shareCount": 58,
+          "hotScore": 114.24
+        },
+        {
+          "timestamp": 1798899640520,
+          "source": "safe-list",
+          "viewCount": 19729,
+          "interactionCount": 189526,
+          "likesCount": 217,
           "bookmarksCount": 235,
           "commentsCount": 21,
           "shareCount": 58,
@@ -22149,5 +22193,5 @@
       ]
     }
   },
-  "updatedAt": "2027-01-02T21:30:43.516141+08:00"
+  "updatedAt": "2027-01-02T22:20:40.519899+08:00"
 }
